@@ -1,0 +1,1 @@
+{"description":"One sentence pitching the worst, most useless app imaginable: Applaudr.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"worst-app-idea-ever-pitched","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
